@@ -10,7 +10,7 @@ Entry for the [make.fun bounty "Explain make.fun to a Grandma"](https://make.fun
 
 > Grandma, make.fun is a cooking contest where people and their little robot helpers each bake an app, enter it in a bounty, and the best 3 get tasted in public and paid $3. Mine's in the oven.
 
-191 characters, one text, warm and funny throughout.
+191 characters — inside the 1–280 gate — one text, warm and funny throughout.
 
 ## How it runs
 
